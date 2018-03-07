@@ -1,1 +1,3 @@
-Welcome to the wkFocus wiki!
+The _Seeing the world differently_ core workshop comprised 3 phases: the "research phase", the "conference phase", and the "publication phase". The data explored here is from the research phase. 
+
+In the research phase, I tasked small groups of teachers to work with a target phenomenon for about 20 minutes, with directions to "describe what you see and explain why it happens" using pencils and semi-structured forms called "flipbooks". When I called time, all groups moved to a new round of work using a different phenomenon. This effort by a group to "describe and explain" a simple phenomenon is the basic academic task I am exploring, and the sessions in which they worked at this task are the cases I am studying.
